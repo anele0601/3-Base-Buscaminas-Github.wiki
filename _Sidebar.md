@@ -1,4 +1,4 @@
-[![mina.jpg](https://i.postimg.cc/2y2z8jCQ/mina.jpg)](https://postimg.cc/WqqR5vFz)
+[![mina.png](https://i.postimg.cc/cLWV5GZZ/mina.png)](https://postimg.cc/dLWHLXLS)
 <br>
 # Contenidos de la Wiki del buscaminas:
 * [Home](https://github.com/anele0601/3-Base-Buscaminas-Github.wiki)
