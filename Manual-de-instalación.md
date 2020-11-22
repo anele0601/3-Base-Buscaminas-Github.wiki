@@ -26,7 +26,6 @@ Para exportar el buscaminas a .jar tenemos dos opciones :
 Como podemos ver en la imagen anterior.
 <br>
 <br>
-
 2)Pulsamos F1 y seleccionamos Java>Export Jar.
 <br>
 <br>
