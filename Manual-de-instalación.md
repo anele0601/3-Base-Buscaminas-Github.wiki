@@ -1,4 +1,3 @@
-# Manual de instalación (VSCODE)
 Instalamos la extensión Project Manager for Java.
 <br>
 
