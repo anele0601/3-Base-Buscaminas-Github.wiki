@@ -1,7 +1,13 @@
 ## BUSCAMINAS
 ### Instrucciones : <br>
 Descargarmos los archivos y pulsamos en "Buscaminas".
+<br>
+<br>
+[![descargas.png](https://i.postimg.cc/Vv4TpD8g/descargas.png)](https://postimg.cc/SY2DzLjY)
+<br>
+<br>
 Y se inciará el juego.
+<br>
 <br>
 En el panel superior encontramos el cronómetro, el botón de inicio y la puntuación.<br>
 Para comenzar la partida deberemos pulsar en el emoticono.<br>
