@@ -22,7 +22,7 @@ Y ahora aparecerán los archivos del buscaminas.
 Para exportar el buscaminas a .jar tenemos dos opciones :
 <br>
 
-1) Pulsar directamente en la flecha, que podemos encontrar en la ventana de Java Project -><br>
+1)Pulsar directamente en la flecha, que podemos encontrar en la ventana de Java Project -><br>
 Como podemos ver en la imagen anterior.
 <br>
 <br>
