@@ -10,7 +10,7 @@ Una vez pulsemos, se iniciará el cronómetro.
 <br>
 Tendremos que ir pulsando las casillas del tablero intentando no caer en una mina, para ello seguiremos
 las indicaciones que representan los números.<br>
-Si no abrimos una mina, la puntuación irá aumentando de uno en uno.
+El tablero cuenta con 20 minas, si no abrimos una mina, la puntuación irá aumentando de uno en uno.
 <br>
 <br>
 [![numeros.png](https://i.postimg.cc/fWSHYzpy/numeros.png)](https://postimg.cc/MXxbSSWJ)
